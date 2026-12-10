@@ -1,0 +1,8 @@
+{
+  "id": "example-express",
+  "name": "Example Express Fab",
+  "note": "Fictional bidder: faster, costs more.",
+  "capabilities": { "maxLayers": 8, "minTrack": 0.127, "minDrill": 0.2, "maxCopper": 2 },
+  "pricing": { "setup": 30, "perBoard": 2.4, "assemblySetup": 40, "assemblyPerBoard": 2.2, "shipping": 9 },
+  "leadDays": 4
+}

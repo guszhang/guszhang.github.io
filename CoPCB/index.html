@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CoPCB Workspace</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="nav">
+    <div class="brand"><span class="logo"></span>CoPCB <small>Quad Motor Controller · rev A</small></div>
+    <nav id="tabs"></nav>
+  </header>
+
+  <main id="viewport"><div id="world"></div></main>
+  <div id="tools"></div>
+  <div id="bubble"></div>
+  <div id="gate"></div>
+  <div id="mask"></div>
+  <section id="home">
+    <h1>What are we going to build today?</h1>
+    <form id="home-form" autocomplete="off">
+      <input id="home-input" maxlength="1000" placeholder="e.g. a board that drives four small motors for my robot">
+      <button type="submit" title="Start">→</button>
+    </form>
+  </section>
+  <div id="proposal"></div>
+  <div id="zoom" title="Wheel or pinch to zoom · right-drag to pan · F to fit">
+    <button id="zoom-out">−</button><span id="zoom-level">100%</span><button id="zoom-in">+</button><button id="zoom-fit">Fit</button>
+  </div>
+
+  <section id="chat">
+    <div id="history">
+      <div class="history-head"><span>Design conversation</span><button class="ghost" id="chat-close">Hide</button></div>
+      <div id="messages"></div>
+    </div>
+    <div id="chips"></div>
+    <div id="context"></div>
+    <form id="chat-form" autocomplete="off">
+      <span class="spark">✦</span>
+      <input id="chat-input" placeholder="Ask or instruct the design agent…">
+      <button type="submit" title="Send">↑</button>
+    </form>
+  </section>
+
+  <div id="toast"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/util.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/canvas.js"></script>
+  <script src="js/board.js"></script>
+  <script src="js/proposals.js"></script>
+  <script src="js/kicad.js"></script>
+  <script src="js/views/brief.js"></script>
+  <script src="js/views/system.js"></script>
+  <script src="js/views/bom.js"></script>
+  <script src="js/views/schematic.js"></script>
+  <script src="js/views/layout.js"></script>
+  <script src="js/views/delivery.js"></script>
+  <script src="js/views/manufacture.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

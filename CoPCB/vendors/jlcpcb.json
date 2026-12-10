@@ -1,0 +1,9 @@
+{
+  "id": "jlcpcb",
+  "name": "JLCPCB",
+  "note": "Default. Sample figures, not a real quote.",
+  "default": true,
+  "capabilities": { "maxLayers": 20, "minTrack": 0.09, "minDrill": 0.15, "maxCopper": 2 },
+  "pricing": { "setup": 8, "perBoard": 1.1, "assemblySetup": 18, "assemblyPerBoard": 1.4, "shipping": 12 },
+  "leadDays": 9
+}

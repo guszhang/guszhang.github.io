@@ -1,0 +1,8 @@
+{
+  "id": "example-campus",
+  "name": "Example Campus Workshop",
+  "note": "Fictional bidder: local pickup, bare boards only, coarse rules.",
+  "capabilities": { "maxLayers": 2, "minTrack": 0.2, "minDrill": 0.3, "maxCopper": 1 },
+  "pricing": { "setup": 5, "perBoard": 3.5, "shipping": 0 },
+  "leadDays": 3
+}
